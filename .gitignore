@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.test_scratch/
+AGENTS.md
+HANDOFF.md
+USER_PROMPT.txt
+*.bak
+*.bak.*
